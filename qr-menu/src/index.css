@@ -1,0 +1,12 @@
+/*
+  TEMPLATE STYLES: These styles are used as a base template.
+  AI is allowed to modify these styles as needed.
+*/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    @apply bg-gradient-to-br from-orange-50 via-white to-amber-50; /* Adjusted for better overall contrast */
+    font-family: 'DM Sans', sans-serif;
+}
